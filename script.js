@@ -1,31 +1,38 @@
 const cases = {
-  merchant: {
-    kicker: "FINTECH / SOFTPOS",
-    title: "SoftPOS Merchant Platform",
-    summary: "A multi-client Android merchant platform supporting payment and day-to-day business workflows. The work spans foundational architecture, reusable components, client-specific configurations, and production delivery.",
-    role: "Built and shipped core merchant experiences, then helped define and enforce the shared Android architecture for navigation, state management, data access, and reusable UI. Worked across client requirements and supported delivery with Product, Backend, Design, and QA.",
-    focus: ["Kotlin and Java Android development", "Multi-flavor / white-label application setup", "MVI and Clean Architecture principles", "Reusable modules and shared components", "Payment, refund, transaction, and merchant workflows", "Release readiness and production support"]
-  },
   adcb: {
     kicker: "FINTECH / BANKING",
-    title: "ADCB Merchant Application",
-    summary: "A bank-focused SoftPOS application combining merchant payment journeys with security and production-readiness requirements.",
-    role: "Owned Android delivery for new requirements and production fixes, contributed to the payment experience, and addressed security findings ahead of release. Collaborated with bank stakeholders and internal engineering, product, and QA teams.",
-    focus: ["RASP runtime protection", "Anti-tamper, anti-rooting, and hook detection", "CyberSource payment integration", "Sale by QR and analytics features", "Security remediation and release validation", "Production support and issue resolution"]
+    title: "ADCB Merchant App",
+    summary: "A bank-grade SoftPOS merchant app, delivered first as a rebranded launch and then owned end to end through new requirements and production fixes.",
+    role: "Shipped the rebranded SoftPOS with Sale by QR, analytics charts, and CyberSource, and launched with zero reported app bugs. Later took end-to-end ownership of the app, integrating anti-tamper, anti-rooting, and hook detection with RASP runtime protection and clearing every critical security gap before release. Enrolled the POS and handled post-go-live bank requests.",
+    focus: ["RASP runtime protection", "Anti-tamper, anti-rooting, and hook detection", "CyberSource payment integration", "Sale by QR and analytics charts", "Security remediation and release validation", "Post-go-live support for the bank"]
+  },
+  yalla: {
+    kicker: "FINTECH / MERCHANT PLATFORM",
+    title: "Yalla Merchant (YVPOS)",
+    summary: "A merchant app for everyday business workflows, built on the shared SoftPOS platform and taken from first release through production.",
+    role: "Drove pen-test certification, cleared all pre-production security findings, launched to production, and provided live support. Added 16 KB page-size support for Play compliance. Defined and enforced the architecture pattern for navigation, state management, data layer, and reusable components, which is now the team standard.",
+    focus: ["Pen-test certification", "MVI and Clean Architecture", "Navigation, state, and data-layer patterns", "Reusable components", "16 KB page-size support", "Production support"]
   },
   sdk: {
     kicker: "FINTECH / DEVELOPER EXPERIENCE",
     title: "PayButton SDK Family",
-    summary: "A family of Android payment SDK integrations designed to support different client requirements while keeping payment capabilities reusable and maintainable.",
-    role: "Contributed to SDK development and client integrations, including tokenization, theming, dependency modernization, and resolving integration blockers across different branded implementations.",
-    focus: ["Payment SDK integration patterns", "Tokenization and secure payment flows", "Theming and client customization", "Dependency modernization", "Integration troubleshooting", "Reusable developer-facing components"]
+    summary: "A family of Android payment SDKs tailored to different clients while keeping payment capabilities reusable and maintainable.",
+    role: "Contributed to the Paysky SDK (tokenization, theming, dependency modernization), the Moamalat SDK (dark mode and tokenization), and the GimPay branded SDK. Unblocked client integrations across the different branded implementations.",
+    focus: ["Tokenization and secure payment flows", "Theming and dark mode", "Dependency modernization", "Branded SDK variants", "Integration troubleshooting", "Developer-facing components"]
+  },
+  gim: {
+    kicker: "FINTECH / WHITE-LABEL",
+    title: "GIM / VodaPay SoftPOS",
+    summary: "A rebranded SoftPOS built on the shared merchant platform, with Universal QR and a VodaPay demo.",
+    role: "Delivered the rebranded SoftPOS with Universal QR and a full VodaPay demo module in 10 days, using the multi-flavor setup of the merchant platform.",
+    focus: ["Universal QR", "Multi-flavor / white-label setup", "Rapid delivery under a tight deadline", "Demo module for VodaPay"]
   },
   health: {
     kicker: "HEALTHCARE / CONNECTED DEVICES",
-    title: "Connected Healthcare Applications",
-    summary: "Android healthcare applications connecting medical devices, mobile experiences, and backend services to make health information more accessible.",
-    role: "Developed healthcare applications integrating medical devices and APIs, including BLE-based device workflows and Dexcom G7 continuous glucose monitoring capabilities. Supported usability, permissions, and report-export flows.",
-    focus: ["Bluetooth Low Energy (BLE)", "Medical device and API integration", "Dexcom G7 CGM integration", "Permissions and device compatibility", "Health readings and dashboard experiences", "Report export and usability"]
+    title: "Keshmam and Apollo",
+    summary: "Android healthcare apps connecting medical devices, mobile experiences, and backend services.",
+    role: "Built Keshmam, an IoT/BLE app that consolidates multi-device health readings into one dashboard for patients and clinicians, and Apollo, with Dexcom G7 continuous glucose monitoring, permissions, and report export built to medical-data usability standards.",
+    focus: ["Bluetooth Low Energy (BLE)", "Medical device and API integration", "Dexcom G7 CGM integration", "Permissions and device compatibility", "Multi-device health dashboard", "Report export and usability"]
   }
 };
 const dialog = document.getElementById("case-dialog");

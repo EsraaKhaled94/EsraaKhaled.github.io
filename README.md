@@ -6,6 +6,8 @@ A responsive, static portfolio website designed for GitHub Pages.
 - `index.html` — page structure and portfolio content
 - `styles.css` — responsive dark visual system and recreated project mockups
 - `script.js` — mobile navigation and interactive project case-study dialogs
+- `assets/adcb-logo.png` — ADCB logo used on the ADCB featured project
+- `assets/yalla-merchant-logo.png` — Yalla Merchant logo used on the merchant app featured project
 
 ## Preview locally
 Open `index.html` in a browser. For a local server, run:
@@ -28,7 +30,8 @@ Then visit `http://localhost:8000`.
 - Review every project description and ensure it accurately reflects your personal contribution.
 - Confirm current job title and employment dates.
 - Add any approved, non-confidential screenshots or diagrams only if you have permission.
-- The portfolio currently uses CSS-drawn illustrative mockups, not client screenshots.
+- The ADCB and Yalla Merchant logos are used on the two featured projects. Confirm you are allowed to display them publicly.
+- The other project visuals are CSS-drawn illustrative mockups, not client screenshots.
 - Do not add proprietary source code, internal architecture diagrams, credentials, customer information, or security implementation details.
 - Confirm the LinkedIn URL and contact details are correct.
 - If you prefer not to display your phone number publicly, remove it from the contact section.
