@@ -133,3 +133,18 @@ img{max-width:100%}
 @media(min-width:1500px){.site-shell{max-width:1560px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(max-width:1150px){.hero-art{overflow:hidden}}
+
+/* ---- Single page: each section starts at the top of the screen ---- */
+:root{--nav-h:88px}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity;scroll-padding-top:var(--nav-h)}
+.topbar{height:var(--nav-h)}
+main>section{scroll-snap-align:start}
+main>section.hero,main>section.work-section,main>section.expertise-section,main>section.experience-section,main>section.about-section,main>section.contact-section{min-height:calc(100svh - var(--nav-h))}
+main>section.hero{display:flex;flex-direction:column;justify-content:center}
+main>section.contact-section{display:flex;flex-direction:column;justify-content:center;align-items:center}
+main>section.trust-strip{scroll-snap-align:none}
+.section{padding-top:clamp(56px,8vw,96px);padding-bottom:clamp(56px,8vw,96px)}
+.hero{padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+.topbar .nav a.active{color:var(--accent)}
+@media(max-width:860px){:root{--nav-h:72px}.nav{top:var(--nav-h)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;scroll-snap-type:none}}
