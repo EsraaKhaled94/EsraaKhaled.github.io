@@ -36,6 +36,7 @@ const cases = {
   }
 };
 const dialog = document.getElementById("case-dialog");
+if (dialog) {
 document.querySelectorAll(".details-button").forEach(button => {
   button.addEventListener("click", () => {
     const item = cases[button.dataset.project];
@@ -56,6 +57,7 @@ document.querySelector(".dialog-close").addEventListener("click", () => dialog.c
 dialog.addEventListener("click", event => {
   if (event.target === dialog) dialog.close();
 });
+}
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".nav");
 menuButton.addEventListener("click", () => {
